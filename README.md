@@ -82,7 +82,7 @@ kiosco-pos/
 
 ```bash
 # Clone
-git clone https://github.com/YOUR_USERNAME/kiosco-pos.git
+git clone https://github.com/leandrob0/kiosco-pos.git
 cd kiosco-pos
 
 # Install frontend dependencies
