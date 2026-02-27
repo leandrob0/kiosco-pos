@@ -1,0 +1,9 @@
+pub mod categories;
+pub mod products;
+pub mod sales;
+pub mod customers;
+pub mod fiado;
+pub mod inventory;
+pub mod pricing;
+pub mod cash_register;
+pub mod reports;
